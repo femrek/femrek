@@ -13,14 +13,12 @@
 
 ---
 
-<!--
-| [![femrek's Stats](https://githubstats.femrek.dev/?username=femrek&show_icons=true&hide_border=true&count_private=true&cache_seconds=3600&theme=react&bg_color=0000)](https://githubstats.femrek.dev/?username=femrek&show_icons=true&hide_border=true&count_private=true&cache_seconds=3600&theme=react&bg_color=0000) | [![femrek's Most used languages](https://githubstats.femrek.dev/top-langs/?username=femrek&show_icons=true&hide_border=true&count_private=true&layout=donut&cache_seconds=3600&hide=cmake,c%2B%2B&langs_count=6&theme=react&bg_color=0000)](https://githubstats.femrek.dev/top-langs/?username=femrek&show_icons=true&hide_border=true&count_private=true&layout=donut&cache_seconds=3600&hide=cmake,c%2B%2B&langs_count=6&theme=react&bg_color=0000) |
+| [![femrek's Stats](https://ghstats.femrek.dev/api?username=femrek&show_icons=true&hide_border=true&count_private=true&cache_seconds=3600&theme=react&bg_color=0000)](https://ghstats.femrek.dev/api?username=femrek&show_icons=true&hide_border=true&count_private=true&cache_seconds=3600&theme=react&bg_color=0000) | [![femrek's Most used languages](https://ghstats.femrek.dev/api/top-langs/?username=femrek&show_icons=true&hide_border=true&count_private=true&layout=donut&cache_seconds=3600&hide=cmake,c%2B%2B&langs_count=6&theme=react&bg_color=0000)](https://ghstats.femrek.dev/api/top-langs/?username=femrek&show_icons=true&hide_border=true&count_private=true&layout=donut&cache_seconds=3600&hide=cmake,c%2B%2B&langs_count=6&theme=react&bg_color=0000) |
 |-|-|
 
-<sup>Stats by https://github.com/anuraghazra/github-readme-stats</sup>
+<sup>Stats by https://github.com/stats-organization/github-stats-extended</sup>
 
 ---
--->
 
 ### Featured Repositories
 
