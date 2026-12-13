@@ -26,6 +26,7 @@
 
 | Repository | Description |
 |------------|-------------|
+| [mock_exam_clock][repo_mock_exam_clock] | Distraction-free analog exam wall clock that simulates real exam hall timing during mock exams. |
 | [flutter_chess_app][repo_flutter_chess_app] | Play chess over sockets with real-time communication. |
 
 #### Libraries
@@ -51,3 +52,4 @@
 [repo_flutter_chess_app]: https://github.com/femrek/flutter_chess_app
 [repo_intellij_pubdev_package_versions]: https://github.com/femrek/intellij-pubdev-package-versions
 [repo_dart_network_openapi_codegen]: https://github.com/femrek/dart-network-openapi-codegen
+[repo_mock_exam_clock]: https://github.com/femrek/mock_exam_clock
